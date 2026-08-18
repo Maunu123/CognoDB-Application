@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: skillbridge
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: COGNODB_URI
+        sync: false
+      - key: COGNODB_USERNAME
+        value: cognodb
+      - key: COGNODB_PASSWORD
+        sync: false
+      - key: COGNODB_DATABASE
+        value: neo4j
+      - key: DEMO_MODE
+        value: "false"

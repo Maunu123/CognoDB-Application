@@ -1,0 +1,19 @@
+{
+  "name": "skillbridge-graph-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A career-path explorer backed by CognoDB",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "seed": "node scripts/seed.js",
+    "check": "node --check server/index.js && node --check server/repository.js && node --check public/app.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "neo4j-driver": "^5.28.1"
+  }
+}

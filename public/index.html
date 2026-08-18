@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore career paths, transferable skills, and mentors through a graph.">
+  <title>SkillBridge — Find your next career move</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header><a class="brand" href="#"><span class="brand-mark">S</span>SkillBridge</a><nav><a href="#explore">Pathfinder</a><a href="#roles">Role atlas</a><a href="#about">Why graph?</a></nav><span id="status" class="status"><i></i>Connecting</span></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Career intelligence, connected</div>
+      <h1>Your experience isn’t a ladder.<br><em>It’s a launchpad.</em></h1>
+      <p>Discover realistic routes between careers, the skills that unlock each move, and mentors who’ve already made the journey.</p>
+      <a class="primary" href="#explore">Map my next move <span>→</span></a>
+      <div class="orbit" aria-hidden="true"><div class="orb orb-a">SQL</div><div class="orb orb-b">ML</div><div class="orb orb-c">UX</div><div class="orb orb-d">API</div><div class="core"><span>8</span>connected roles</div></div>
+    </section>
+
+    <section class="explorer" id="explore">
+      <div class="section-heading"><div><span class="kicker">PATHFINDER</span><h2>See the moves between here and there.</h2></div><p>Our graph looks beyond job titles to find shared skills and viable transitions.</p></div>
+      <div class="finder-card">
+        <div class="field"><label for="from">I’m currently a</label><select id="from" disabled><option>Loading roles…</option></select></div>
+        <div class="swap" aria-hidden="true">→</div>
+        <div class="field"><label for="to">I want to become a</label><select id="to" disabled><option>Loading roles…</option></select></div>
+        <button id="find" class="find" disabled>Find my paths</button>
+      </div>
+      <div id="notice" class="notice hidden" role="status"></div>
+      <div id="results" class="results"><div class="welcome"><div class="mini-graph"><i></i><i></i><i></i></div><h3>Your route will appear here</h3><p>Choose two roles to reveal up to three realistic pathways.</p></div></div>
+    </section>
+
+    <section class="roles-section" id="roles"><div class="section-heading"><div><span class="kicker">ROLE ATLAS</span><h2>Explore the neighborhood.</h2></div><p>Every role is a bundle of skills—and every shared skill is a possible bridge.</p></div><div id="role-grid" class="role-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></section>
+
+    <section class="graph-story" id="about"><span class="kicker">WHY A GRAPH?</span><h2>Careers are shaped by relationships.</h2><div class="story-grid"><article><b>01</b><h3>Multi-hop discovery</h3><p>Find routes through roles you may never have considered—not just direct matches.</p></article><article><b>02</b><h3>Shared-skill signals</h3><p>Connect people and opportunities through overlapping capabilities in real time.</p></article><article><b>03</b><h3>Paths that explain themselves</h3><p>Every recommendation includes the relationships and learning steps behind it.</p></article></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span>SkillBridge</a><p>Built with CognoDB · openCypher · Neo4j Driver</p><p>Graph-powered career mobility</p></footer>
+  <script type="module" src="/app.js"></script>
+</body></html>
